@@ -324,7 +324,7 @@ Auto-Completion:
 
 [[Back to top]](#top)
 
-### <a name="notetype">K – Kill U – Use B – Buy r – Repair/Restock l - Loot L - Level N - Note</a>
+### <a name="notetype">K – Kill ; U – Use ; B – Buy ; r – Repair/Restock ; l - Loot ; L - Level ; N - Note</a>
 
 None of these steps auto-complete on their own. They all behave exactly the same, and you should supply a tag to help them auto-complete if at all possible. Avoid the N type step as much as possible since it doesn't give the user any visual cue on what to do.
 
