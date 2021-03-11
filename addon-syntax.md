@@ -274,7 +274,7 @@ Skipping:
 
 [[Back to top]](#top)
 
-### <a name="run">R – Run F – Fly b – Boat/Zeppelin H – Hearth P - Portal</a>
+### <a name="run">R – Run ; F – Fly ; b – Boat/Zeppelin ; H – Hearth ; P - Portal</a>
 
 These steps are all really variations on the same type – a location change.
 
