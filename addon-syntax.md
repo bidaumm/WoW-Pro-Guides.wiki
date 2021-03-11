@@ -48,7 +48,7 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|CS| – Coordinate Auto-complete in Sequence](#waycomplete)
     *   [|FLY|XXX| – Step will not be enabled if the character can fly in the referenced content](#fly)
     *   [|ITEM|######| - Links an item at the beginning of the step note](#item)
-    *   [|IZ|Zone| - In Zone](#inzone)  
+    *   [|IZ|Zone| - In Zone] (#inzone)  
     *   [|L|####| – Loot](#loot)
     *   [|LEAD|qid| – Lead In Quest](#lead)
     *   [|LVL| – Level](#level)
@@ -146,6 +146,8 @@ The guide registration functions are what tells the addon the overall informatio
 
 7.  The return value
 	The guide object is returned, which you can now feed into some additional functions to more fully describe the guide.
+
+[[Back to top]](#top)
 
 ### <a name="description">Guide Registration Functions Descriptions</a>
 
