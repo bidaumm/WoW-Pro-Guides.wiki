@@ -147,7 +147,7 @@ The guide registration functions are what tells the addon the overall informatio
 7.  The return value
 	The guide object is returned, which you can now feed into some additional functions to more fully describe the guide.
 
-### <a name="description">Guide Description Functions</a>
+### <a name="description">Guide Registration Functions Descriptions</a>
 
 *   __WoWPro:GuideLevels(guide, start_level, end_level, mean_level)__\
 	This is now Optional.\
