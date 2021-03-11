@@ -62,6 +62,7 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|P| – Profession](#profession)
     *   [|PET| – Pet Detector](#pet)
     *   [|PRE|####| – Prerequisite](#pre)
+    *   [|P| – Profession| – Profession](#profession)
     *   [|QG|Some text| – Quest Gossip](#qg)
     *   [|QID|####| – Quest ID](#qid)
     *   [|QO|#| – Quest Objective](#qo)
