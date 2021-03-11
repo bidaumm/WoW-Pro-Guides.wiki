@@ -48,7 +48,7 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|CS| – Coordinate Auto-complete in Sequence](#waycomplete)
     *   [|FLY|XXX| – Step will not be enabled if the character can fly in the referenced content](#fly)
     *   [|ITEM|######| - Links an item at the beginning of the step note](#item)
-    *   [|IZ|Zone| - In Zone] (#inzone)  
+    *   [|IZ|Zone| - In Zone](#inzone)  
     *   [|L|####| – Loot](#loot)
     *   [|LEAD|qid| – Lead In Quest](#lead)
     *   [|LVL| – Level](#level)
