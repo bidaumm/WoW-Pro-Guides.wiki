@@ -350,6 +350,8 @@ Example:
 r Sell Junk|ACTIVE|179|M|30.06,71.52|N|Sell your junk to Adlin Pridedrift.|
 </pre>
 
+[[Back to top]](#top)
+
 ### <a name="commentstep">; - Comment Step</a>
 
 Use this to put a comment into the guide. Since the guide lines are in a LUA bracket quote pair, you can not use a LUA double hyphen (--) to comment out a line.
