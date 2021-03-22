@@ -27,7 +27,7 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [L - Level](#notetype)
     *   [N - Note](#notetype)
     *   [P – Portal](#run)
-    *   [r – Repair/Restock](#notetype)
+    *   [r – Repair/Restock](#repair)
     *   [R – Run](#run)
     *   [t – Quest Turn-in (suppressible)](#supressturnin)
     *   [T – Quest Turn-in](#turnin)
@@ -325,7 +325,7 @@ Auto-Completion:
 
 [[Back to top]](#top)
 
-### <a name="notetype">K – Kill ; U – Use ; B – Buy ; r – Repair/Restock ; l - Loot ; L - Level ; N - Note</a>
+### <a name="notetype">K – Kill ; U – Use ; B – Buy ; l - Loot ; L - Level ; N - Note</a>
 
 None of these steps auto-complete on their own. They all behave exactly the same, and you should supply a tag to help them auto-complete if at all possible. Avoid the N type step as much as possible since it doesn't give the user any visual cue on what to do.
 
@@ -339,6 +339,16 @@ Auto-Completion:
 *	IMPORTANT: This step has no auto-completion on it's own! You'll need to supply a tag to do that. Commonly used tags include |L| and |QO|. The above example uses a |L| tag. You can also effectively auto-complete with the use of an |ACTIVE| or |AVAILABLE| tag followed by a QID, note: -QID means when the quest is NOT active. For Note, Fly, or Run steps, using an ACTIVE tag instead of the QID will make sure that step is only active when that quest is active. Similarly, using an AVAILABLE when those steps lead you to an Accept step will complete them once the quest gets in your quest log. The only tricky thing is when an Run or Portal step is part of a quest and it involves a loading screen. Sometimes if you are lucky there is a QO tag that you may be able to use to auto-complete the step or using the zone name as the step name to complete on that basis.
 
 [[Back to top]](#top)
+
+### <a name="repair">r - Repair</a>
+
+This step will auto-complete when the player opens the vendor window from a NPC that can repair.
+
+Example:
+
+<pre class="bb-code-block">
+r Sell Junk|ACTIVE|179|M|30.06,71.52|N|Sell your junk to Adlin Pridedrift.|
+</pre>
 
 ### <a name="commentstep">; - Comment Step</a>
 
